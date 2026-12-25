@@ -2146,7 +2146,7 @@ wheels = [
 
 [[package]]
 name = "para-files"
-version = "2.3"
+version = "2.3.1"
 source = { editable = "." }
 dependencies = [
     { name = "defusedxml" },
